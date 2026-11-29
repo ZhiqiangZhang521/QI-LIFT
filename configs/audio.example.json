@@ -1,0 +1,8 @@
+{
+  "target_sr": 16000,
+  "vad_frame_ms": 30,
+  "vad_aggressiveness": 2,
+  "min_pause_seconds": 0.2,
+  "low_energy_percentile": 10.0,
+  "n_jobs": 1
+}
